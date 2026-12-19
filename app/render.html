@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <!-- The bird pages are already colour-corrected and dithered to the six panel
+         inks (Fugleramme's dither), so paperlesspaper must not dither them again. -->
+    <meta name="paperless:epd-optimize" content='{"enabled":false}' />
+    <title>Gob</title>
+    <link rel="stylesheet" href="./paperless.css" />
+    <style>
+      html,
+      body {
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #fff;
+      }
+      #bird {
+        display: block;
+        width: 100vw;
+        height: 100vh;
+        object-fit: contain;
+        image-rendering: pixelated;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="website-has-loading-element"></div>
+    <img id="bird" alt="" />
+
+    <script type="module">
+      import {
+        waitForPayload,
+        getSettings,
+        getQuerySettings,
+        mergeSettings,
+        markLoading,
+        markReady,
+        markError
+      } from "./paperless.js";
+
+      const DEFAULTS = {
+        stationId: "5152",
+        mode: "station", // "station" | "birdOfDay"
+        useStation: true, // older setting, still honoured
+        pick: "rotate", // "rotate" | "latest"
+        period: "day", // "day" | "week"
+        fallbackPerDay: 2,
+        // testing only: date=YYYY-MM-DD, hour=0-23, offline=true
+        date: "",
+        hour: "",
+        offline: false,
+        colourTest: "off" // temporary: "<bird id>/original" or "<bird id>/corrected"
+      };
+      const SCARCE_MIN = 3; // a scarce bird needs this many detections before it is shown
+      const STATION_TIMEOUT_MS = 5000;
+
+      // Older and newer scientific names for the same bird, so a station using
+      // either still matches our list.
+      const ALIASES = {
+        "Coloeus monedula": "Corvus monedula",
+        "Carduelis cannabina": "Linaria cannabina",
+        "Acanthis cannabina": "Linaria cannabina",
+        "Carduelis spinus": "Spinus spinus",
+        "Carduelis chloris": "Chloris chloris",
+        "Anas strepera": "Mareca strepera",
+        "Anas penelope": "Mareca penelope",
+        "Larus melanocephalus": "Ichthyaetus melanocephalus",
+        "Sterna sandvicensis": "Thalasseus sandvicensis",
+        "Parus ater": "Periparus ater",
+        "Parus caeruleus": "Cyanistes caeruleus",
+        "Delichon urbica": "Delichon urbicum",
+        "Saxicola torquatus": "Saxicola rubicola",
+        "Saxicola torquata": "Saxicola rubicola",
+        "Larus ridibundus": "Chroicocephalus ridibundus",
+        "Motacilla alba yarrellii": "Motacilla alba"
+      };
+
+      const img = document.querySelector("#bird");
+
+      function dublinNow(settings) {
+        const now = new Date();
+        const parts = Object.fromEntries(
+          new Intl.DateTimeFormat("en-GB", {
+            timeZone: "Europe/Dublin",
+            year: "numeric",
+            month: "numeric",
+            day: "numeric",
+            hour: "numeric",
+            hourCycle: "h23"
+          })
+            .formatToParts(now)
+            .map((p) => [p.type, Number(p.value)])
+        );
+        let { year, month, day, hour } = parts;
+        if (/^\d{4}-\d{2}-\d{2}$/.test(String(settings.date))) {
+          [year, month, day] = String(settings.date).split("-").map(Number);
+        }
+        if (String(settings.hour) !== "") hour = Number(settings.hour);
+        const dayNumber = Math.floor(Date.UTC(year, month - 1, day) / 86400000);
+        return { month, hour, dayNumber };
+      }
+
+      // Small deterministic hash, so the same slot always gives the same bird.
+      function hash(n) {
+        let x = (n ^ 0x9e3779b9) >>> 0;
+        x = Math.imul(x ^ (x >>> 16), 0x85ebca6b) >>> 0;
+        x = Math.imul(x ^ (x >>> 13), 0xc2b2ae35) >>> 0;
+        return (x ^ (x >>> 16)) >>> 0;
+      }
+
+      async function fetchStation(settings) {
+        const id = String(settings.stationId).trim();
+        if (!/^\d+$/.test(id)) throw new Error("station number must be digits");
+        const period = settings.period === "week" ? "week" : "day";
+        const url = `https://app.birdweather.com/api/v1/stations/${id}/species?period=${period}&limit=100`;
+        const ctl = new AbortController();
+        const timer = setTimeout(() => ctl.abort(), STATION_TIMEOUT_MS);
+        try {
+          const res = await fetch(url, { signal: ctl.signal });
+          if (!res.ok) throw new Error(`station answered ${res.status}`);
+          const body = await res.json();
+          return Array.isArray(body.species) ? body.species : [];
+        } finally {
+          clearTimeout(timer);
+        }
+      }
+
+      function heardBirds(species, birds, month) {
+        const bySci = new Map(birds.map((b) => [b.sci, b]));
+        const seen = new Map();
+        for (const s of species) {
+          const sci = ALIASES[s.scientificName] || s.scientificName;
+          const bird = bySci.get(sci);
+          if (!bird || !bird.m.includes(month)) continue; // not on our Irish list, or out of season
+          const total = Number(s.detections?.total) || 0;
+          if (total < (bird.s ? SCARCE_MIN : 1)) continue; // scarce birds need more than one call
+          const latest = Date.parse(s.latestDetectionAt) || 0;
+          const prev = seen.get(bird.id);
+          if (!prev || total > prev.total) seen.set(bird.id, { bird, total, latest });
+        }
+        return [...seen.values()];
+      }
+
+      function choose(settings, birds, heard, when) {
+        if (heard.length) {
+          if (settings.pick === "latest") {
+            heard.sort((a, b) => b.latest - a.latest);
+            return { bird: heard[0].bird, source: "station" };
+          }
+          // Take turns: a different heard bird each hour, in a fixed order.
+          heard.sort((a, b) => b.total - a.total || a.bird.id.localeCompare(b.bird.id));
+          const i = (when.dayNumber * 24 + when.hour) % heard.length;
+          return { bird: heard[i].bird, source: "station" };
+        }
+        // Irish bird of the day: in season, not a scarce bird, once or twice a day.
+        const pool = birds.filter((b) => b.m.includes(when.month) && !b.s);
+        const perDay = Number(settings.fallbackPerDay) === 1 ? 1 : 2;
+        const slot = when.dayNumber * perDay + (perDay === 2 && when.hour >= 12 ? 1 : 0);
+        return { bird: pool[hash(slot) % pool.length], source: "fallback" };
+      }
+
+      async function renderPayload(payload) {
+        try {
+          markLoading();
+          const settings = mergeSettings(DEFAULTS, getSettings(payload), getQuerySettings());
+          const when = dublinNow(settings);
+          const birds = await (await fetch("./birds.json")).json();
+
+          let heard = [];
+          const offline = settings.offline === true || settings.offline === "true";
+          const stationMode = settings.mode !== "birdOfDay" && settings.useStation !== false && settings.useStation !== "false";
+          if (stationMode && !offline) {
+            try {
+              heard = heardBirds(await fetchStation(settings), birds, when.month);
+            } catch (err) {
+              console.warn("[gob] station unavailable, using bird of the day:", err);
+            }
+          }
+
+          const portrait = window.innerHeight > window.innerWidth;
+          const test = String(settings.colourTest || "off");
+          if (/^[a-z-]+\/(original|corrected)$/.test(test)) {
+            // Colour test: one fixed page, the same plate in either version.
+            const [id, version] = test.split("/");
+            img.src = `./test/${id}-${version}-${portrait ? "p" : "l"}.png`;
+            document.body.dataset.source = "test";
+            await img.decode();
+            markReady();
+            return;
+          }
+
+          const { bird, source } = choose(settings, birds, heard, when);
+          const layout = settings.layout || "alternate";
+          // Birds with two matching plates can show both, stacked, on a portrait page.
+          // Alternate: stacked on even days, one big plate on odd days (and the single
+          // plates still take turns, so every plate gets shown).
+          const stacked = portrait && bird.k === 1 &&
+            (layout === "stacked" || (layout === "alternate" && when.dayNumber % 2 === 0));
+          const turn = layout === "alternate" && bird.k === 1 ? Math.floor(when.dayNumber / 2) : when.dayNumber;
+          const variant = turn % bird.n;
+          img.src = stacked
+            ? `./birds/${bird.id}-stack-p.png`
+            : `./birds/${bird.id}-${variant}-${portrait ? "p" : "l"}.png`;
+          img.alt = bird.en;
+          document.body.dataset.source = source;
+          document.body.dataset.bird = bird.id;
+          await img.decode();
+          markReady();
+        } catch (error) {
+          markError(error);
+        }
+      }
+
+      const payload = await waitForPayload({ timeoutMs: 500, onUpdate: renderPayload });
+      await renderPayload(payload);
+    </script>
+  </body>
+</html>

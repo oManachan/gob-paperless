@@ -1,0 +1,3622 @@
+[
+ {
+  "id": "carduelis-carduelis",
+  "en": "Goldfinch",
+  "ga": "Lasair choille",
+  "sci": "Carduelis carduelis",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/carduelis-carduelis-2.webp",
+   "birds/carduelis-carduelis.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00224.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIIGoldfinch.jpg"
+   }
+  ]
+ },
+ {
+  "id": "erithacus-rubecula",
+  "en": "Robin",
+  "ga": "Spideog",
+  "sci": "Erithacus rubecula",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/erithacus-rubecula-2.webp",
+   "birds/erithacus-rubecula.webp"
+  ],
+  "credits": [
+   {
+    "source": "dresser",
+    "url": "https://commons.wikimedia.org/wiki/File:H._E._Dresser._A_history_of_the_birds_of_Europe._Volume_II._1871-1881.jpg"
+   },
+   {
+    "source": "dresser",
+    "url": "https://commons.wikimedia.org/wiki/File:A_history_of_the_birds_of_Europe_(Pl._644)_(6989225270).jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "pica-pica",
+  "en": "Magpie",
+  "ga": "Snag breac",
+  "sci": "Pica pica",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/pica-pica-2.webp",
+   "birds/pica-pica.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00052.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:The_birds_of_Europe_(1837)_(14751991055).jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "troglodytes-troglodytes",
+  "en": "Wren",
+  "ga": "Dreolín",
+  "sci": "Troglodytes troglodytes",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/troglodytes-troglodytes-2.webp",
+   "birds/troglodytes-troglodytes.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00088.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://digital.lib.ku.edu/ku-gould/10905"
+   }
+  ]
+ },
+ {
+  "id": "prunella-modularis",
+  "en": "Dunnock",
+  "ga": "Donnóg",
+  "sci": "Prunella modularis",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/prunella-modularis-2.webp",
+   "birds/prunella-modularis.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00236.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIHedge_Accentor.jpg"
+   }
+  ]
+ },
+ {
+  "id": "cyanistes-caeruleus",
+  "en": "Blue Tit",
+  "ga": "Meantán gorm",
+  "sci": "Cyanistes caeruleus",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/cyanistes-caeruleus-2.webp",
+   "birds/cyanistes-caeruleus.webp"
+  ],
+  "credits": [
+   {
+    "source": "keulemans",
+    "url": "https://commons.wikimedia.org/wiki/File:Cyanistes_caeruleus_1869.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIIBlue_Tit.jpg"
+   }
+  ]
+ },
+ {
+  "id": "turdus-merula",
+  "en": "Blackbird",
+  "ga": "Lon dubh",
+  "sci": "Turdus merula",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/turdus-merula-2.webp",
+   "birds/turdus-merula-3.webp",
+   "birds/turdus-merula-4.webp",
+   "birds/turdus-merula.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00002.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8864205/female-blackbird-1828-1838-wilhelm-von-wright"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8864828/blackbird-male-1828-1838-wilhelm-von-wright"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIBlackbird.jpg"
+   }
+  ],
+  "stack": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "turdus-iliacus",
+  "en": "Redwing",
+  "ga": "Deargán sneachta",
+  "sci": "Turdus iliacus",
+  "months": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/turdus-iliacus-2.webp",
+   "birds/turdus-iliacus-3.webp",
+   "birds/turdus-iliacus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00003.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/1320141/free-illustration-image-turdus-iliacus-von-wright-brothers-bird"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIISongthrushRedwing.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "periparus-ater",
+  "en": "Coal Tit",
+  "ga": "Meantán dubh",
+  "sci": "Periparus ater",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/periparus-ater-2.webp",
+   "birds/periparus-ater.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8864270/coal-tit-1829-magnus-von-wright"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00087.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "columba-livia",
+  "en": "Feral Pigeon",
+  "ga": "Colm aille",
+  "sci": "Columba livia",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/columba-livia.webp"
+  ],
+  "credits": [
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVRock_Dove.jpg"
+   }
+  ]
+ },
+ {
+  "id": "regulus-regulus",
+  "en": "Goldcrest",
+  "ga": "Cíorbhuí",
+  "sci": "Regulus regulus",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/regulus-regulus-2.webp",
+   "birds/regulus-regulus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00088.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00088.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "fringilla-coelebs",
+  "en": "Chaffinch",
+  "ga": "Rí rua",
+  "sci": "Fringilla coelebs",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/fringilla-coelebs-2.webp",
+   "birds/fringilla-coelebs-3.webp",
+   "birds/fringilla-coelebs-4.webp",
+   "birds/fringilla-coelebs.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00223.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Fringilla_coelebs_f.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00223.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIIChaffinch.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "pyrrhula-pyrrhula",
+  "en": "Bullfinch",
+  "ga": "Corcrán coille",
+  "sci": "Pyrrhula pyrrhula",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/pyrrhula-pyrrhula-2.webp",
+   "birds/pyrrhula-pyrrhula-5.webp",
+   "birds/pyrrhula-pyrrhula.webp"
+  ],
+  "credits": [
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIIBullfinch.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8863889/male-bullfinch-1829-magnus-von-wright"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIIBullfinch.jpg"
+   }
+  ]
+ },
+ {
+  "id": "columba-palumbus",
+  "en": "Woodpigeon",
+  "ga": "Colm coille",
+  "sci": "Columba palumbus",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/columba-palumbus-2.webp",
+   "birds/columba-palumbus-3.webp",
+   "birds/columba-palumbus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00340.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8864643/image-public-domain-wood-illustration"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVWood_Pigeon.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "parus-major",
+  "en": "Great Tit",
+  "ga": "Meantán mór",
+  "sci": "Parus major",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/parus-major-2.webp",
+   "birds/parus-major-3.webp",
+   "birds/parus-major.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00141.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8864670/great-tit-1829-wilhelm-von-wright"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:The_birds_of_Europe_(1837)_(14771793513).jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "corvus-monedula",
+  "en": "Jackdaw",
+  "ga": "Cág",
+  "sci": "Corvus monedula",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/coloeus-monedula-2.webp",
+   "birds/coloeus-monedula-3.webp",
+   "birds/coloeus-monedula.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00244.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8864271/jackdaw-1828-1838-magnus-von-wright"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:The_birds_of_Europe_(1837)_(14752000105).jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "sturnus-vulgaris",
+  "en": "Starling",
+  "ga": "Druid",
+  "sci": "Sturnus vulgaris",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/sturnus-vulgaris-2.webp",
+   "birds/sturnus-vulgaris-3.webp",
+   "birds/sturnus-vulgaris.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00006.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00005.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIIStarling.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "larus-argentatus",
+  "en": "Herring Gull",
+  "ga": "Faoileán scadán",
+  "sci": "Larus argentatus",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/larus-argentatus-2.webp",
+   "birds/larus-argentatus-3.webp",
+   "birds/larus-argentatus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00123.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00122.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeVHerring_Gull.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "aegithalos-caudatus",
+  "en": "Long-tailed Tit",
+  "ga": "Meantán earrfhada",
+  "sci": "Aegithalos caudatus",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/aegithalos-caudatus-2.webp",
+   "birds/aegithalos-caudatus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8864445/long-tailed-tit-1828-wilhelm-von-wright",
+    "edited": "Black eye-band added (Irish/British race) by oManachan"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00249.jpg",
+    "edited": "Black eye-band added (Irish/British race) by oManachan"
+   }
+  ]
+ },
+ {
+  "id": "passer-domesticus",
+  "en": "House Sparrow",
+  "ga": "Gealbhan binne",
+  "sci": "Passer domesticus",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/passer-domesticus-2.webp",
+   "birds/passer-domesticus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00220.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00220.jpg"
+   }
+  ],
+  "stack": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "numenius-arquata",
+  "en": "Curlew",
+  "ga": "Crotach",
+  "sci": "Numenius arquata",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/numenius-arquata-2.webp",
+   "birds/numenius-arquata.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00133.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVCommon_Curlew.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "spinus-spinus",
+  "en": "Siskin",
+  "ga": "Siscín",
+  "sci": "Spinus spinus",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/spinus-spinus-2.webp",
+   "birds/spinus-spinus-3.webp",
+   "birds/spinus-spinus-4.webp",
+   "birds/spinus-spinus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00071.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8865153/eurasian-siskin-female-1828-magnus-von-wright"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00071.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIISiskin.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "haematopus-ostralegus",
+  "en": "Oystercatcher",
+  "ga": "Roilleach",
+  "sci": "Haematopus ostralegus",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/haematopus-ostralegus-2.webp",
+   "birds/haematopus-ostralegus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00328.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVOyster_Catcher.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "ardea-cinerea",
+  "en": "Grey Heron",
+  "ga": "Corr réisc",
+  "sci": "Ardea cinerea",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/ardea-cinerea-2.webp",
+   "birds/ardea-cinerea.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8865146/young-grey-heron-1828-1838-wilhelm-von-wright"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVCommon_Heron.jpg"
+   }
+  ]
+ },
+ {
+  "id": "corvus-frugilegus",
+  "en": "Rook",
+  "ga": "Rúcach",
+  "sci": "Corvus frugilegus",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/corvus-frugilegus-2.webp",
+   "birds/corvus-frugilegus-3.webp",
+   "birds/corvus-frugilegus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00016.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8863731/rook-1828-1838-magnus-von-wright"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIIRook.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "turdus-philomelos",
+  "en": "Song Thrush",
+  "ga": "Smólach ceoil",
+  "sci": "Turdus philomelos",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/turdus-philomelos-2.webp",
+   "birds/turdus-philomelos.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8865066/song-thrush-1828-magnus-von-wright"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00201.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "linaria-cannabina",
+  "en": "Linnet",
+  "ga": "Gleoiseach",
+  "sci": "Linaria cannabina",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/linaria-cannabina.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00092.jpg"
+   }
+  ]
+ },
+ {
+  "id": "fulica-atra",
+  "en": "Coot",
+  "ga": "Cearc cheannann",
+  "sci": "Fulica atra",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/fulica-atra-2.webp",
+   "birds/fulica-atra-3.webp",
+   "birds/fulica-atra.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00161.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8865119/eurasian-coot-1828-1838-wilhelm-von-wright"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVCoot.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "sylvia-atricapilla",
+  "en": "Blackcap",
+  "ga": "Caipín dubh",
+  "sci": "Sylvia atricapilla",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/sylvia-atricapilla.webp"
+  ],
+  "credits": [
+   {
+    "source": "gould",
+    "url": "https://digital.lib.ku.edu/ku-gould/10945"
+   }
+  ]
+ },
+ {
+  "id": "chloris-chloris",
+  "en": "Greenfinch",
+  "ga": "Glasán darach",
+  "sci": "Chloris chloris",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/chloris-chloris-2.webp",
+   "birds/chloris-chloris.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00226.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00226.jpg"
+   }
+  ],
+  "stack": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "apus-apus",
+  "en": "Swift",
+  "ga": "Gabhlán gaoithe",
+  "sci": "Apus apus",
+  "months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/apus-apus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00010.jpg"
+   }
+  ]
+ },
+ {
+  "id": "anas-crecca",
+  "en": "Teal",
+  "ga": "Praslacha",
+  "sci": "Anas crecca",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/anas-crecca-2.webp",
+   "birds/anas-crecca-3.webp",
+   "birds/anas-crecca.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00279.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00179.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeVCommon_Teal.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "phylloscopus-collybita",
+  "en": "Chiffchaff",
+  "ga": "Tiuf-teaf",
+  "sci": "Phylloscopus collybita",
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/phylloscopus-collybita-2.webp",
+   "birds/phylloscopus-collybita-3.webp",
+   "birds/phylloscopus-collybita.webp"
+  ],
+  "credits": [
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIMelodious_Willow_Wren.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00211.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8864154/image-public-domain-bird-animal"
+   }
+  ],
+  "stack": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "pluvialis-squatarola",
+  "en": "Grey Plover",
+  "ga": "Feadóg ghlas",
+  "sci": "Pluvialis squatarola",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/pluvialis-squatarola-2.webp",
+   "birds/pluvialis-squatarola.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00331.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVGrey_Plover.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "corvus-cornix",
+  "en": "Hooded Crow",
+  "ga": "Caróg liath",
+  "sci": "Corvus cornix",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/corvus-cornix.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8863558/hooded-crow-1828-1838-wilhelm-von-wright"
+   }
+  ]
+ },
+ {
+  "id": "pluvialis-apricaria",
+  "en": "Golden Plover",
+  "ga": "Feadóg bhuí",
+  "sci": "Pluvialis apricaria",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/pluvialis-apricaria-2.webp",
+   "birds/pluvialis-apricaria-3.webp",
+   "birds/pluvialis-apricaria.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00337.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00336.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVGolden_Plover.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "gallinago-gallinago",
+  "en": "Snipe",
+  "ga": "Naoscach",
+  "sci": "Gallinago gallinago",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/gallinago-gallinago-2.webp",
+   "birds/gallinago-gallinago-3.webp",
+   "birds/gallinago-gallinago.webp"
+  ],
+  "credits": [
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVGrey_Snipe.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00128.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVSabines_Snipe_Common_Snipe.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "chroicocephalus-ridibundus",
+  "en": "Black-headed Gull",
+  "ga": "Sléibhín",
+  "sci": "Chroicocephalus ridibundus",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/chroicocephalus-ridibundus-2.webp",
+   "birds/chroicocephalus-ridibundus-3.webp",
+   "birds/chroicocephalus-ridibundus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00047.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00125.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeVLaughing_Gull.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "anas-platyrhynchos",
+  "en": "Mallard",
+  "ga": "Mallard",
+  "sci": "Anas platyrhynchos",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/anas-platyrhynchos-2.webp",
+   "birds/anas-platyrhynchos-3.webp",
+   "birds/anas-platyrhynchos-4.webp",
+   "birds/anas-platyrhynchos-5.webp",
+   "birds/anas-platyrhynchos.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00029.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00281.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00028.jpg"
+   },
+   {
+    "source": "dekay",
+    "url": "https://commons.wikimedia.org/wiki/File:240._The_Mallard_(Anas_boschas)._241._The_Black_Duck_(Anas_obscura)_(NYPL_b14505696-113650).tiff"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeVCommon_Wild_Duck.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "melanitta-nigra",
+  "en": "Common Scoter",
+  "ga": "Scótar",
+  "sci": "Melanitta nigra",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/melanitta-nigra-2.webp",
+   "birds/melanitta-nigra-3.webp",
+   "birds/melanitta-nigra-4.webp",
+   "birds/melanitta-nigra-5.webp",
+   "birds/melanitta-nigra.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00155.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00262.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8864086/image-public-domain-illustration-black"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8864128/image-public-domain-black-bird"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeVBlack_Scoter.jpg"
+   }
+  ],
+  "stack": [
+   3,
+   0
+  ]
+ },
+ {
+  "id": "branta-leucopsis",
+  "en": "Barnacle Goose",
+  "ga": "Gé ghiúrainn",
+  "sci": "Branta leucopsis",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/branta-leucopsis-2.webp",
+   "birds/branta-leucopsis-3.webp",
+   "birds/branta-leucopsis.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Svenska_F%C3%A5glar_(Branta_leucopsis).jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00057.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeVBernicle_Goose.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "delichon-urbicum",
+  "en": "House Martin",
+  "ga": "Gabhlán binne",
+  "sci": "Delichon urbicum",
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/delichon-urbicum-2.webp",
+   "birds/delichon-urbicum-3.webp",
+   "birds/delichon-urbicum-4.webp",
+   "birds/delichon-urbicum.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00195.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00196.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8863794/image-public-domain-house-bird"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIMartin.jpg"
+   }
+  ],
+  "stack": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "corvus-corone",
+  "en": "Carrion Crow",
+  "ga": "Caróg dhubh",
+  "sci": "Corvus corone",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": true,
+  "plates": [
+   "birds/corvus-corone.webp"
+  ],
+  "credits": [
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIICarrion_Crow.jpg"
+   }
+  ]
+ },
+ {
+  "id": "buteo-buteo",
+  "en": "Buzzard",
+  "ga": "Clamhán",
+  "sci": "Buteo buteo",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/buteo-buteo-2.webp",
+   "birds/buteo-buteo-3.webp",
+   "birds/buteo-buteo.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00035.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00034.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeICommon_Buzzard.jpg"
+   }
+  ]
+ },
+ {
+  "id": "anthus-trivialis",
+  "en": "Tree Pipit",
+  "ga": "Riabhóg choille",
+  "sci": "Anthus trivialis",
+  "months": [
+   4,
+   5,
+   8,
+   9
+  ],
+  "scarce": true,
+  "plates": [
+   "birds/anthus-trivialis-2.webp",
+   "birds/anthus-trivialis.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00144.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIITree_Pipit.jpg"
+   }
+  ]
+ },
+ {
+  "id": "gallinula-chloropus",
+  "en": "Moorhen",
+  "ga": "Cearc uisce",
+  "sci": "Gallinula chloropus",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/gallinula-chloropus-2.webp",
+   "birds/gallinula-chloropus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00114.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVCommon_Gallinule.jpg"
+   }
+  ]
+ },
+ {
+  "id": "turdus-viscivorus",
+  "en": "Mistle Thrush",
+  "ga": "Smólach mór",
+  "sci": "Turdus viscivorus",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/turdus-viscivorus-2.webp",
+   "birds/turdus-viscivorus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00233.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIMissel_Thrush.jpg"
+   }
+  ]
+ },
+ {
+  "id": "motacilla-cinerea",
+  "en": "Grey Wagtail",
+  "ga": "Glasóg liath",
+  "sci": "Motacilla cinerea",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/motacilla-cinerea.webp"
+  ],
+  "credits": [
+   {
+    "source": "gould",
+    "url": "https://digital.lib.ku.edu/ku-gould/10837"
+   }
+  ]
+ },
+ {
+  "id": "motacilla-alba",
+  "en": "Pied Wagtail",
+  "ga": "Glasóg shráide",
+  "sci": "Motacilla alba",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/motacilla-alba-3.webp"
+  ],
+  "credits": [
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIPied_Wagtail.jpg"
+   }
+  ]
+ },
+ {
+  "id": "charadrius-hiaticula",
+  "en": "Ringed Plover",
+  "ga": "Feadóg chladaigh",
+  "sci": "Charadrius hiaticula",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/charadrius-hiaticula.webp"
+  ],
+  "credits": [
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVRingDottrell.jpg"
+   }
+  ]
+ },
+ {
+  "id": "rallus-aquaticus",
+  "en": "Water Rail",
+  "ga": "Rálóg uisce",
+  "sci": "Rallus aquaticus",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/rallus-aquaticus-2.webp",
+   "birds/rallus-aquaticus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00117.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVWater_Rail.jpg"
+   }
+  ]
+ },
+ {
+  "id": "passer-montanus",
+  "en": "Tree Sparrow",
+  "ga": "Gealbhan crainn",
+  "sci": "Passer montanus",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": true,
+  "plates": [
+   "birds/passer-montanus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00070.jpg"
+   }
+  ]
+ },
+ {
+  "id": "hirundo-rustica",
+  "en": "Swallow",
+  "ga": "Fáinleog",
+  "sci": "Hirundo rustica",
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/hirundo-rustica-2.webp",
+   "birds/hirundo-rustica.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00018.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIChimney_Swallow.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "tyto-alba",
+  "en": "Barn Owl",
+  "ga": "Scréachóg reilige",
+  "sci": "Tyto alba",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/tyto-alba-2.webp",
+   "birds/tyto-alba.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00232.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIBarn_Owl.jpg"
+   }
+  ]
+ },
+ {
+  "id": "calidris-alpina",
+  "en": "Dunlin",
+  "ga": "Breacóg",
+  "sci": "Calidris alpina",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/calidris-alpina-2.webp",
+   "birds/calidris-alpina-3.webp",
+   "birds/calidris-alpina-4.webp",
+   "birds/calidris-alpina-5.webp",
+   "birds/calidris-alpina.webp"
+  ],
+  "credits": [
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVDunlin.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00048.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00084.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8864857/dunlin-autumn-1828-1838-wilhelm-von-wright"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVSchinzs_Sandpiper.jpg"
+   }
+  ],
+  "stack": [
+   1,
+   3
+  ]
+ },
+ {
+  "id": "coccothraustes-coccothraustes",
+  "en": "Hawfinch",
+  "ga": "Glasán gobmhór",
+  "sci": "Coccothraustes coccothraustes",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "scarce": true,
+  "plates": [
+   "birds/coccothraustes-coccothraustes.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00004.jpg"
+   }
+  ]
+ },
+ {
+  "id": "numenius-phaeopus",
+  "en": "Whimbrel",
+  "ga": "Crotach eanaigh",
+  "sci": "Numenius phaeopus",
+  "months": [
+   4,
+   5,
+   7,
+   8,
+   9
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/numenius-phaeopus-2.webp",
+   "birds/numenius-phaeopus-3.webp",
+   "birds/numenius-phaeopus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00132.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8864177/whimbrel-1828-1838-magnus-von-wright"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVWhimbrel.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "tadorna-tadorna",
+  "en": "Shelduck",
+  "ga": "Seil-lacha",
+  "sci": "Tadorna tadorna",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/tadorna-tadorna-2.webp",
+   "birds/tadorna-tadorna.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00056.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeVCommon_Sheldrake.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "emberiza-schoeniclus",
+  "en": "Reed Bunting",
+  "ga": "Gealóg ghiolcaí",
+  "sci": "Emberiza schoeniclus",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/emberiza-schoeniclus-2.webp",
+   "birds/emberiza-schoeniclus-3.webp",
+   "birds/emberiza-schoeniclus-4.webp",
+   "birds/emberiza-schoeniclus.webp"
+  ],
+  "credits": [
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIIMarsh_Bunting.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Emberiza_schoeniclus.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00054.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIIReed_Bunting.jpg"
+   }
+  ]
+ },
+ {
+  "id": "mareca-strepera",
+  "en": "Gadwall",
+  "ga": "Gadual",
+  "sci": "Mareca strepera",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/mareca-strepera-2.webp",
+   "birds/mareca-strepera.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00280.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://digital.lib.ku.edu/ku-gould/9907"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "anser-brachyrhynchus",
+  "en": "Pink-footed Goose",
+  "ga": "Gé ghobghearr",
+  "sci": "Anser brachyrhynchus",
+  "months": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "scarce": true,
+  "plates": [
+   "birds/anser-brachyrhynchus-2.webp",
+   "birds/anser-brachyrhynchus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00030.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Svenska_F%C3%A5glar_(Anser_brachyrhynchus).jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "anas-acuta",
+  "en": "Pintail",
+  "ga": "Biorearrach",
+  "sci": "Anas acuta",
+  "months": [
+   1,
+   2,
+   3,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/anas-acuta-2.webp",
+   "birds/anas-acuta-3.webp",
+   "birds/anas-acuta-4.webp",
+   "birds/anas-acuta-5.webp",
+   "birds/anas-acuta.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00274.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00275.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00276.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00159.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeVPintail_Duck.jpg"
+   }
+  ],
+  "stack": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "scolopax-rusticola",
+  "en": "Woodcock",
+  "ga": "Creabhar",
+  "sci": "Scolopax rusticola",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/scolopax-rusticola-2.webp",
+   "birds/scolopax-rusticola-3.webp",
+   "birds/scolopax-rusticola.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00126.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8864090/image-public-domain-bird-animal"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVWoodcock.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "muscicapa-striata",
+  "en": "Spotted Flycatcher",
+  "ga": "Cuilire liath",
+  "sci": "Muscicapa striata",
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/muscicapa-striata-2.webp",
+   "birds/muscicapa-striata.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00061.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIISpotted_Flycatcher.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "garrulus-glandarius",
+  "en": "Jay",
+  "ga": "Scréachóg",
+  "sci": "Garrulus glandarius",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/garrulus-glandarius.webp"
+  ],
+  "credits": [
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:The_birds_of_Europe_(1837)_(14751675612).jpg"
+   }
+  ]
+ },
+ {
+  "id": "thalasseus-sandvicensis",
+  "en": "Sandwich Tern",
+  "ga": "Geabhróg scothdhubh",
+  "sci": "Thalasseus sandvicensis",
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/thalasseus-sandvicensis-2.webp",
+   "birds/thalasseus-sandvicensis.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00180.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeVSandwich_Tern.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "tringa-nebularia",
+  "en": "Greenshank",
+  "ga": "Laidhrín glas",
+  "sci": "Tringa nebularia",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/tringa-nebularia-2.webp",
+   "birds/tringa-nebularia-3.webp",
+   "birds/tringa-nebularia.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00085.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8864299/image-public-domain-bird-animal"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVGreenshank.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "streptopelia-decaocto",
+  "en": "Collared Dove",
+  "ga": "Fearán baicdhubh",
+  "sci": "Streptopelia decaocto",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/streptopelia-decaocto.webp"
+  ],
+  "credits": [
+   {
+    "source": "keulemans",
+    "url": "https://commons.wikimedia.org/wiki/File:Onze_vogels_in_huis_en_tuin_(12238985825).jpg"
+   }
+  ]
+ },
+ {
+  "id": "anser-albifrons",
+  "en": "White-fronted Goose",
+  "ga": "Gé bhánéadanach",
+  "sci": "Anser albifrons",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/anser-albifrons-2.webp",
+   "birds/anser-albifrons-3.webp",
+   "birds/anser-albifrons-4.webp",
+   "birds/anser-albifrons-5.webp",
+   "birds/anser-albifrons.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00286.jpg",
+    "edited": "Bill recoloured orange (Greenland race) by oManachan"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Svenska_F%C3%A5glar_(Anser_albifrons).jpg",
+    "edited": "Bill recoloured orange (Greenland race) by oManachan"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00285.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8863938/white-fronted-goose-1829-magnus-von-wright",
+    "edited": "Bill recoloured orange (Greenland race) by oManachan"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeVWhite-fronted_Goose.jpg",
+    "edited": "Bill recoloured orange (Greenland race) by oManachan"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "certhia-familiaris",
+  "en": "Treecreeper",
+  "ga": "Snag coiteann",
+  "sci": "Certhia familiaris",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/certhia-familiaris-2.webp",
+   "birds/certhia-familiaris.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00065.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIICommon_Creeper.jpg"
+   }
+  ]
+ },
+ {
+  "id": "phasianus-colchicus",
+  "en": "Pheasant",
+  "ga": "Piasún",
+  "sci": "Phasianus colchicus",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/phasianus-colchicus-2.webp",
+   "birds/phasianus-colchicus-3.webp",
+   "birds/phasianus-colchicus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00095.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00094.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVCommon_Pheasant.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "actitis-hypoleucos",
+  "en": "Common Sandpiper",
+  "ga": "Gobadán coiteann",
+  "sci": "Actitis hypoleucos",
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/actitis-hypoleucos-2.webp",
+   "birds/actitis-hypoleucos.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00049.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVCommon_Sandpiper.jpg"
+   }
+  ]
+ },
+ {
+  "id": "mareca-penelope",
+  "en": "Wigeon",
+  "ga": "Rualacha",
+  "sci": "Mareca penelope",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/mareca-penelope-2.webp",
+   "birds/mareca-penelope-3.webp",
+   "birds/mareca-penelope-4.webp",
+   "birds/mareca-penelope.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00278.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00026.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00277.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeVWidgeon.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "turdus-pilaris",
+  "en": "Fieldfare",
+  "ga": "Sacán",
+  "sci": "Turdus pilaris",
+  "months": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/turdus-pilaris.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00008.jpg"
+   }
+  ]
+ },
+ {
+  "id": "corvus-corax",
+  "en": "Raven",
+  "ga": "Fiach dubh",
+  "sci": "Corvus corax",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/corvus-corax-2.webp",
+   "birds/corvus-corax-3.webp",
+   "birds/corvus-corax.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00017.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/12230698/image-art-vintage-public-domain"
+   },
+   {
+    "source": "gould",
+    "url": "https://digital.lib.ku.edu/ku-gould/10527"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "alcedo-atthis",
+  "en": "Kingfisher",
+  "ga": "Cruidín",
+  "sci": "Alcedo atthis",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/alcedo-atthis-2.webp",
+   "birds/alcedo-atthis.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00247.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIKingfisher.jpg"
+   }
+  ]
+ },
+ {
+  "id": "puffinus-puffinus",
+  "en": "Manx Shearwater",
+  "ga": "Cánóg dhubh",
+  "sci": "Puffinus puffinus",
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/puffinus-puffinus.webp"
+  ],
+  "credits": [
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeVManks_Shearwater.jpg"
+   }
+  ]
+ },
+ {
+  "id": "phoenicurus-ochruros",
+  "en": "Black Redstart",
+  "ga": "Earrdheargán dubh",
+  "sci": "Phoenicurus ochruros",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "scarce": true,
+  "plates": [
+   "birds/phoenicurus-ochruros-2.webp",
+   "birds/phoenicurus-ochruros.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00199.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://digital.lib.ku.edu/ku-gould/11041"
+   }
+  ]
+ },
+ {
+  "id": "anser-anser",
+  "en": "Greylag Goose",
+  "ga": "Gé ghlas",
+  "sci": "Anser anser",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/anser-anser-2.webp",
+   "birds/anser-anser-3.webp",
+   "birds/anser-anser.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Svenska_F%C3%A5glar_(Anser_anser).jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00287.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://digital.lib.ku.edu/ku-gould/9983"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "dendrocopos-major",
+  "en": "Great Spotted Woodpecker",
+  "ga": "Mórchnagaire breac",
+  "sci": "Dendrocopos major",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/dendrocopos-major-2.webp",
+   "birds/dendrocopos-major-3.webp",
+   "birds/dendrocopos-major-4.webp",
+   "birds/dendrocopos-major.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00192.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00191.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00015.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIIGreat_Spotted_Woodpecker.jpg"
+   }
+  ]
+ },
+ {
+  "id": "fringilla-montifringilla",
+  "en": "Brambling",
+  "ga": "Breacán",
+  "sci": "Fringilla montifringilla",
+  "months": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/fringilla-montifringilla-2.webp",
+   "birds/fringilla-montifringilla-3.webp",
+   "birds/fringilla-montifringilla-4.webp",
+   "birds/fringilla-montifringilla.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00222.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00221.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00222.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIIBramble_Finch.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "bombycilla-garrulus",
+  "en": "Waxwing",
+  "ga": "Síodeiteach",
+  "sci": "Bombycilla garrulus",
+  "months": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "scarce": true,
+  "plates": [
+   "birds/bombycilla-garrulus-2.webp",
+   "birds/bombycilla-garrulus-3.webp",
+   "birds/bombycilla-garrulus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00062.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00147.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:The_birds_of_Europe_(1837)_(14565285848).jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "phylloscopus-inornatus",
+  "en": "Yellow-browed Warbler",
+  "ga": "Ceolaire buímhalach",
+  "sci": "Phylloscopus inornatus",
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "scarce": true,
+  "plates": [
+   "birds/phylloscopus-inornatus-2.webp",
+   "birds/phylloscopus-inornatus.webp"
+  ],
+  "credits": [
+   {
+    "source": "dresser",
+    "url": "https://commons.wikimedia.org/wiki/File:Phylloscopus_inornatus._Dresser.jpg"
+   },
+   {
+    "source": "dresser",
+    "url": "https://commons.wikimedia.org/wiki/File:Phylloscopus_inornatus._Dresser.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "saxicola-rubicola",
+  "en": "Stonechat",
+  "ga": "Caislín cloch",
+  "sci": "Saxicola rubicola",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/saxicola-rubicola-2.webp",
+   "birds/saxicola-rubicola.webp"
+  ],
+  "credits": [
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIStonechat.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIStonechat.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "anthus-pratensis",
+  "en": "Meadow Pipit",
+  "ga": "Riabhóg mhóna",
+  "sci": "Anthus pratensis",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/anthus-pratensis-2.webp",
+   "birds/anthus-pratensis.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00145.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIMeadow_Pipit.jpg"
+   }
+  ]
+ },
+ {
+  "id": "phylloscopus-trochilus",
+  "en": "Willow Warbler",
+  "ga": "Ceolaire sailí",
+  "sci": "Phylloscopus trochilus",
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/phylloscopus-trochilus-2.webp",
+   "birds/phylloscopus-trochilus-3.webp",
+   "birds/phylloscopus-trochilus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00212.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8865004/willow-warbler-1829-wilhelm-von-wright"
+   },
+   {
+    "source": "gould",
+    "url": "https://digital.lib.ku.edu/ku-gould/10897"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "tringa-totanus",
+  "en": "Redshank",
+  "ga": "Cosdeargán",
+  "sci": "Tringa totanus",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/tringa-totanus-2.webp",
+   "birds/tringa-totanus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00324.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVRedshank.jpg"
+   }
+  ]
+ },
+ {
+  "id": "botaurus-stellaris",
+  "en": "Bittern",
+  "ga": "Bonnán",
+  "sci": "Botaurus stellaris",
+  "months": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "scarce": true,
+  "plates": [
+   "birds/botaurus-stellaris-2.webp",
+   "birds/botaurus-stellaris.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00290.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVCommon_Bittern.jpg"
+   }
+  ]
+ },
+ {
+  "id": "gavia-stellata",
+  "en": "Red-throated Diver",
+  "ga": "Lóma rua",
+  "sci": "Gavia stellata",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/gavia-stellata-2.webp",
+   "birds/gavia-stellata-3.webp",
+   "birds/gavia-stellata.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00136.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00165.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeVRed-throated_Diver.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "tringa-ochropus",
+  "en": "Green Sandpiper",
+  "ga": "Gobadán glas",
+  "sci": "Tringa ochropus",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": true,
+  "plates": [
+   "birds/tringa-ochropus-2.webp",
+   "birds/tringa-ochropus-3.webp",
+   "birds/tringa-ochropus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00322.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://www.rawpixel.com/image/8864930/green-sandpiper-1828-1838-wilhelm-von-wright"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVGreen_Sandpiper_Wood_Sandpiper.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "larus-marinus",
+  "en": "Great Black-backed Gull",
+  "ga": "Droimneach mór",
+  "sci": "Larus marinus",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/larus-marinus-2.webp",
+   "birds/larus-marinus-3.webp",
+   "birds/larus-marinus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00121.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00120.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeVGreat_Black-backed_Gull.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "emberiza-citrinella",
+  "en": "Yellowhammer",
+  "ga": "Buíóg",
+  "sci": "Emberiza citrinella",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/emberiza-citrinella-2.webp",
+   "birds/emberiza-citrinella-3.webp",
+   "birds/emberiza-citrinella-4.webp",
+   "birds/emberiza-citrinella-5.webp",
+   "birds/emberiza-citrinella.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00069.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00227.jpg"
+   },
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00068.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIIYellow_Bunting.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIIYellow_Bunting.jpg"
+   }
+  ],
+  "stack": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "coturnix-coturnix",
+  "en": "Quail",
+  "ga": "Gearg",
+  "sci": "Coturnix coturnix",
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "scarce": true,
+  "plates": [
+   "birds/coturnix-coturnix-2.webp",
+   "birds/coturnix-coturnix.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00096.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVQuail.jpg"
+   }
+  ]
+ },
+ {
+  "id": "asio-otus",
+  "en": "Long-eared Owl",
+  "ga": "Ceann cait",
+  "sci": "Asio otus",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": false,
+  "plates": [
+   "birds/asio-otus-2.webp",
+   "birds/asio-otus.webp"
+  ],
+  "credits": [
+   {
+    "source": "vonwright",
+    "url": "https://commons.wikimedia.org/wiki/File:Bird_illustration_from_Svenska_F%C3%A5glar_(Swedish_Birds)_by_the_von_Wright_brothers_from_rawpixel%27s_original_edition_of_the_publication_00245.jpg"
+   },
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:Asio_otus_by_John_Gould.jpg"
+   }
+  ]
+ },
+ {
+  "id": "ichthyaetus-melanocephalus",
+  "en": "Mediterranean Gull",
+  "ga": "Sléibhín meánmhuirí",
+  "sci": "Ichthyaetus melanocephalus",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "scarce": true,
+  "plates": [
+   "birds/ichthyaetus-melanocephalus.webp"
+  ],
+  "credits": [
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeVBlack-headed_Gull.jpg"
+   }
+  ]
+ },
+ {
+  "id": "streptopelia-turtur",
+  "en": "Turtle Dove",
+  "ga": "Fearán",
+  "sci": "Streptopelia turtur",
+  "months": [
+   5,
+   8,
+   9,
+   10
+  ],
+  "scarce": true,
+  "plates": [
+   "birds/streptopelia-turtur.webp"
+  ],
+  "credits": [
+   {
+    "source": "gould",
+    "url": "https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVTurtle_Dove.jpg"
+   }
+  ]
+ }
+]
