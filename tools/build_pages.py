@@ -12,6 +12,7 @@ dithered with Fugleramme's own dither and saved in paperlesspaper's
 six device colours, so the frame shows them as they are.
 Usage: python -I build_pages.py <fugleramme src> <artwork dir> <species.json> <out dir> [slug ...]"""
 import json
+import os
 import sys
 from pathlib import Path
 sys.path.insert(0, sys.argv[1])
@@ -28,7 +29,7 @@ from colour_lut import correct
 art_dir, species_file, out = Path(sys.argv[2]), Path(sys.argv[3]), Path(sys.argv[4])
 only = set(sys.argv[5:])
 out.mkdir(parents=True, exist_ok=True)
-EDITS = Path(__file__).resolve().parent.parent / "art_edits"
+EDITS = Path(os.environ.get("GOB_EDITS", Path(__file__).resolve().parent.parent / "art_edits"))
 # Fugleramme's ink order: black, white, yellow, red, blue, green -> device colours
 DEVICE = [(0, 0, 0), (255, 255, 255), (255, 255, 0), (255, 0, 0), (0, 0, 255), (0, 255, 0)]
 PORTRAIT, LANDSCAPE = (480, 800), (800, 480)
@@ -36,8 +37,16 @@ SINGLE_MM, STACK_MM, LAND_MM = 7.0, 6.0, 7.0
 MIN_PX = N.px_for_mm(5.0)
 
 
-def src(plate):
-    e = EDITS / Path(plate).name
+def src(plate, orient=""):
+    """The plate to draw: an edited copy if there is one. A plate can also have a
+    landscape-only edit (name.landscape.webp), e.g. a tall branch cropped so the
+    bird can be drawn bigger on a wide page."""
+    name = Path(plate)
+    if orient:
+        e = EDITS / f"{name.stem}.{orient}{name.suffix}"
+        if e.exists():
+            return e
+    e = EDITS / name.name
     return e if e.exists() else art_dir / "classic" / plate
 
 
@@ -123,7 +132,8 @@ for b in species:
     arts = [N.load(src(p)) for p in b["plates"]]
     for i, a in enumerate(arts):
         save(portrait_single(a, label), f'{b["id"]}-{i}-p.png')
-        save(landscape(a, b["ga"], b["en"]), f'{b["id"]}-{i}-l.png')
+        wide = N.load(src(b["plates"][i], "landscape"))
+        save(landscape(wide, b["ga"], b["en"]), f'{b["id"]}-{i}-l.png')
     if "stack" in b:
         save(portrait_stack([arts[i] for i in b["stack"]], label), f'{b["id"]}-stack-p.png')
     print(b["id"], len(arts), flush=True)

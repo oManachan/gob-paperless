@@ -52,7 +52,7 @@
         date: "",
         hour: "",
         offline: false,
-        colourTest: "off" // temporary: "<bird id>/original" or "<bird id>/corrected"
+        colourTest: "off" // temporary test page: "<bird id>/original|corrected|plain|leaves|spring|summer|autumn|winter"
       };
       const SCARCE_MIN = 3; // a scarce bird needs this many detections before it is shown
       const STATION_TIMEOUT_MS = 5000;
@@ -182,8 +182,8 @@
 
           const portrait = window.innerHeight > window.innerWidth;
           const test = String(settings.colourTest || "off");
-          if (/^[a-z-]+\/(original|corrected)$/.test(test)) {
-            // Colour test: one fixed page, the same plate in either version.
+          if (/^[a-z-]+\/(original|corrected|plain|leaves|spring|summer|autumn|winter)$/.test(test)) {
+            // Test page: one fixed page, the same plate in either version.
             const [id, version] = test.split("/");
             img.src = `./test/${id}-${version}-${portrait ? "p" : "l"}.png`;
             document.body.dataset.source = "test";

@@ -1,6 +1,6 @@
 {
   "name": "Gob",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Irish birds as hand-coloured plates: birds heard at a nearby BirdWeather station, or a seasonal Irish bird of the day when it's quiet. Names in Irish and English.",
   "renderPage": "./render.html",
   "icon": "./assets/icon.png",
@@ -95,7 +95,7 @@
       },
       "colourTest": {
         "type": "string",
-        "title": "Colour test",
+        "title": "Test page",
         "enum": [
           "off",
           "erithacus-rubecula/original",
@@ -113,7 +113,28 @@
           "chloris-chloris/original",
           "chloris-chloris/corrected",
           "cyanistes-caeruleus/original",
-          "cyanistes-caeruleus/corrected"
+          "cyanistes-caeruleus/corrected",
+          "tyto-alba/plain",
+          "tyto-alba/leaves",
+          "erithacus-rubecula/plain",
+          "erithacus-rubecula/leaves",
+          "larus-argentatus/plain",
+          "larus-argentatus/leaves",
+          "sturnus-vulgaris/plain",
+          "sturnus-vulgaris/leaves",
+          "charadrius-hiaticula/plain",
+          "charadrius-hiaticula/leaves",
+          "troglodytes-troglodytes/plain",
+          "troglodytes-troglodytes/leaves",
+          "erithacus-rubecula/spring",
+          "erithacus-rubecula/summer",
+          "erithacus-rubecula/autumn",
+          "erithacus-rubecula/winter",
+          "asio-otus/plain",
+          "asio-otus/spring",
+          "asio-otus/summer",
+          "asio-otus/autumn",
+          "asio-otus/winter"
         ],
         "enumNames": [
           "Off: show the birds as normal",
@@ -132,10 +153,31 @@
           "Greenfinch: original colours",
           "Greenfinch: corrected colours",
           "Blue Tit: original colours",
-          "Blue Tit: corrected colours"
+          "Blue Tit: corrected colours",
+          "Leaves test, Barn Owl: plain",
+          "Leaves test, Barn Owl: leaf frame",
+          "Leaves test, Robin: plain",
+          "Leaves test, Robin: leaf frame",
+          "Leaves test, Herring Gull: plain",
+          "Leaves test, Herring Gull: leaf frame",
+          "Leaves test, Starling: plain",
+          "Leaves test, Starling: leaf frame",
+          "Leaves test, Ringed Plover: plain",
+          "Leaves test, Ringed Plover: leaf frame",
+          "Leaves test, Wren: plain",
+          "Leaves test, Wren: leaf frame",
+          "Seasons test, Robin: spring",
+          "Seasons test, Robin: summer",
+          "Seasons test, Robin: autumn",
+          "Seasons test, Robin: winter",
+          "Seasons test, Long-eared Owl: plain",
+          "Seasons test, Long-eared Owl: spring",
+          "Seasons test, Long-eared Owl: summer",
+          "Seasons test, Long-eared Owl: autumn",
+          "Seasons test, Long-eared Owl: winter"
         ],
         "default": "off",
-        "description": "Temporary: shows one fixed page so the colour correction can be compared on the frame. Set back to Off when done."
+        "description": "Temporary: shows one fixed page for comparing on the frame: colours (original vs corrected), the leaf frame (plain vs leaves), or the seasonal plants. Set back to Off when done."
       }
     }
   }

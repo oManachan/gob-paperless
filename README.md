@@ -56,7 +56,7 @@ the public station directly.
 | Period | Last 24 hours, or last 7 days |
 | Bird of the day | Once or twice a day |
 | Portrait pages | Alternate, always two plates, or always one big plate |
-| Colour test | Temporary: one fixed page in original or corrected colours, for comparing on the frame |
+| Test page | Temporary: one fixed page for comparing on the frame, original vs corrected colours, plain vs a leaf frame, or the four seasonal leaf frames |
 
 ## How it works
 
@@ -90,6 +90,10 @@ out pixel-for-pixel identical to the pre-rendered files, in both orientations.
   - Long-tailed Tit: the black eye-band of the Irish race painted on.
   - Pied Wagtail, Bullfinch, Jay: only the plates that match Irish
     birds are used.
+- **Tall plates cropped.** Where a long branch or reed bed made the bird small,
+  the plate is cropped top and bottom, more for landscape pages, with the cut
+  ends faded into the paper (Wren, Goldfinch, Brambling, Reed Bunting, Siskin,
+  Blue Tit, Chaffinch). The crops are listed in `tools/crop_plate.py`.
 - **Colour correction, measured not guessed.** With only six inks, the dither
   pushes some hues off course: a robin's dark olive back came out brown.
   `tools/colour_lut.py` dithers a flat patch of every colour on a grid,
@@ -112,16 +116,17 @@ out pixel-for-pixel identical to the pre-rendered files, in both orientations.
 | --- | --- |
 | `app/` | The integration: `config.json`, `render.html`, `birds.json`, the pre-rendered pages and icon |
 | `data/species.json` | The 96 species: names, months, scarce flag, plates, stacked pair, credits |
-| `art_edits/` | Plates corrected to the Irish race |
-| `app/test/` | Colour-test pages: eight birds in original and corrected colours |
+| `art_edits/` | Plates corrected to the Irish race, and tall plates cropped |
+| `app/test/` | Test pages: eight birds in original and corrected colours, six birds plain and with a leaf frame, and the Robin and Long-eared Owl with each season's plants |
 | `data/colour_lut.npz` | The colour correction table |
 | `tools/` | The page builder, colour table builder and plate-editing scripts (need a Fugleramme checkout) |
 
 ## Status
 
 Built and verified against paperlesspaper's renderer. Testing on the physical
-frame is in progress, including the colour correction (the Colour test
-setting). Planned: more Irish species, and choosing any
+frame is in progress, including the colour correction and a leaf frame
+whose plants change with the season (the Test page setting). Changes by
+version: [`CHANGELOG.md`](CHANGELOG.md). Planned: more Irish species, and choosing any
 BirdWeather station in Ireland.
 
 ## Credits and licences
@@ -132,6 +137,12 @@ BirdWeather station in Ireland.
   von Wright, Dresser and others. CC BY-SA 4.0. The rendered pages and the
   edited plates are released under the same licence. Per-plate sources:
   [`ATTRIBUTION.md`](ATTRIBUTION.md).
+- **Leaf frame (test pages):** oak, hawthorn, birch, blackthorn, cherry, pine
+  and juniper sprigs from Fugleramme's perch art, cut from public-domain plates
+  in Palmstruch's *Svensk Botanik*, Michaux and Köhler. CC BY-SA 4.0. Ivy,
+  holly, sloe and rowan cut from Thomé's *Flora von Deutschland, Österreich
+  und der Schweiz* (1885, plates by Walther Müller), public domain; the cut-outs
+  are released under CC BY-SA 4.0. Sources in `ATTRIBUTION.md`.
 - **Page layout and dithering:** adapted from Fugleramme (MIT).
 - **Bird detections:** [BirdWeather](https://app.birdweather.com) station 5152.
 - **Integration runtime** (`app/paperless.*`): from paperlesspaper's

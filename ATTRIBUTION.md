@@ -264,3 +264,28 @@ licence.
 - Names are set in Gentium Book Plus (SIL Open Font License 1.1), as rendered by Fugleramme.
 - Bird detections: [BirdWeather](https://app.birdweather.com), station 5152.
 - `app/paperless.js`, `app/paperless.css`, `app/paperless.iife.js`: paperlesspaper's `@paperlesspaper/openintegration` runtime, copied in as its guide instructs.
+
+## Leaf frame (test pages)
+
+Sprigs from Fugleramme's perch art, used around the edges of the leaf-frame test pages in `app/test/`. CC BY-SA 4.0.
+
+| Sprig | Source |
+|---|---|
+| Oak shoot | Palmstruch, *Svensk Botanik* vol. 2 - https://archive.org/details/svenskbotanik02palm/page/n8 |
+| Hawthorn branch | Palmstruch, *Svensk Botanik* vol. 3 - https://archive.org/details/svenskbotanik03palm/page/n56 |
+| Blackthorn branch | Palmstruch, *Svensk Botanik* vol. 3 - https://archive.org/details/svenskbotanik03palm/page/n32 |
+| Birch twig | Michaux - https://commons.wikimedia.org/wiki/File:NAS-070_Betula_pendula.png |
+| Cherry branch | Köhler, *Medizinal-Pflanzen*, plate 36 - https://commons.wikimedia.org/wiki/File:K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_(Plate_36)_BHL303634.jpg |
+| Scots pine bough | Köhler, *Medizinal-Pflanzen*, plate 7 - https://commons.wikimedia.org/wiki/File:K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_(Plate_7)_BHL303574.jpg |
+| Juniper sprig | Köhler, *Medizinal-Pflanzen*, plate 53 - https://commons.wikimedia.org/wiki/File:K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_(Plate_53)_BHL303668.jpg |
+
+### Seasonal plants (test pages)
+
+Cut from Otto Wilhelm Thomé, *Flora von Deutschland, Österreich und der Schweiz* (Gera, 1885), plates by Walther Müller, via Wikimedia Commons. Public domain. The cut-outs (paper and letter labels removed) are by oManachan and released under CC BY-SA 4.0.
+
+| Plant | Used for | Edits |
+|---|---|---|
+| Ivy (*Hedera helix*) | Autumn flowers; winter leaves and berries | Cut out |
+| Holly (*Ilex aquifolium*) | Winter berries | Cut out; the flowers on the branch replaced with copies of Thomé's own berry from the same plate, so it shows the winter berries |
+| Blackthorn / sloe (*Prunus spinosa*) | Autumn fruit | Cut out |
+| Rowan (*Sorbus aucuparia*) | Summer flowers (softened); autumn berries | Cut out; summer flower heads made less yellow so they read softer on the panel |
