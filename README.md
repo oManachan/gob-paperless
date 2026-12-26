@@ -56,7 +56,7 @@ the public station directly.
 | Period | Last 24 hours, or last 7 days |
 | Bird of the day | Once or twice a day |
 | Portrait pages | Alternate, always two plates, or always one big plate |
-| Test page | Temporary: one fixed page for comparing on the frame, original vs corrected colours, plain vs a leaf frame, or the four seasonal leaf frames |
+| Test page | Temporary: one fixed page for comparing on the frame, original vs corrected colours (plus half-strength and warm-only for three birds), plain vs a leaf frame, the four seasonal leaf frames, or four paper warmths |
 
 ## How it works
 
@@ -117,7 +117,7 @@ out pixel-for-pixel identical to the pre-rendered files, in both orientations.
 | `app/` | The integration: `config.json`, `render.html`, `birds.json`, the pre-rendered pages and icon |
 | `data/species.json` | The 96 species: names, months, scarce flag, plates, stacked pair, credits |
 | `art_edits/` | Plates corrected to the Irish race, and tall plates cropped |
-| `app/test/` | Test pages: eight birds in original and corrected colours, six birds plain and with a leaf frame, and the Robin and Long-eared Owl with each season's plants |
+| `app/test/` | Test pages: eight birds in original and corrected colours (three also at half strength and warm colours only), six birds plain and with a leaf frame, the Robin and Long-eared Owl with each season's plants, and the Robin and Barn Owl on four paper warmths, and an ink chart |
 | `data/colour_lut.npz` | The colour correction table |
 | `tools/` | The page builder, colour table builder and plate-editing scripts (need a Fugleramme checkout) |
 

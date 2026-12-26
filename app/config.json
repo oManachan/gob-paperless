@@ -1,6 +1,6 @@
 {
   "name": "Gob",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Irish birds as hand-coloured plates: birds heard at a nearby BirdWeather station, or a seasonal Irish bird of the day when it's quiet. Names in Irish and English.",
   "renderPage": "./render.html",
   "icon": "./assets/icon.png",
@@ -8,13 +8,13 @@
     "en"
   ],
   "nativeSettings": {
-    "mode": "station",
+    "mode": "Birds heard at the station (bird of the day when quiet)",
     "stationId": "5152",
-    "pick": "rotate",
-    "period": "day",
-    "fallbackPerDay": 2,
-    "layout": "alternate",
-    "colourTest": "off"
+    "pick": "Take turns through today's birds",
+    "period": "24 hours",
+    "fallbackPerDay": "Twice a day",
+    "layout": "Alternate: two plates one day, one big plate the next",
+    "colourTest": "Off"
   },
   "formSchema": {
     "type": "object",
@@ -23,14 +23,10 @@
         "type": "string",
         "title": "What to show",
         "enum": [
-          "station",
-          "birdOfDay"
-        ],
-        "enumNames": [
           "Birds heard at the station (bird of the day when quiet)",
           "Irish bird of the day only"
         ],
-        "default": "station"
+        "default": "Birds heard at the station (bird of the day when quiet)"
       },
       "stationId": {
         "type": "string",
@@ -42,118 +38,68 @@
         "type": "string",
         "title": "Which heard bird to show",
         "enum": [
-          "rotate",
-          "latest"
-        ],
-        "enumNames": [
           "Take turns through today's birds",
           "The bird heard most recently"
         ],
-        "default": "rotate"
+        "default": "Take turns through today's birds"
       },
       "period": {
         "type": "string",
         "title": "Birds heard in the last",
         "enum": [
-          "day",
-          "week"
-        ],
-        "enumNames": [
           "24 hours",
           "7 days"
         ],
-        "default": "day"
+        "default": "24 hours"
       },
       "fallbackPerDay": {
-        "type": "integer",
+        "type": "string",
         "title": "Bird of the day changes per day",
         "enum": [
-          1,
-          2
-        ],
-        "enumNames": [
           "Once a day",
           "Twice a day"
         ],
-        "default": 2
+        "default": "Twice a day"
       },
       "layout": {
         "type": "string",
         "title": "Portrait pages",
         "enum": [
-          "alternate",
-          "stacked",
-          "single"
-        ],
-        "enumNames": [
           "Alternate: two plates one day, one big plate the next",
           "Always two plates, one above the other",
           "Always one big plate"
         ],
-        "default": "alternate",
+        "default": "Alternate: two plates one day, one big plate the next",
         "description": "Only for birds with two matching plates, when the frame stands upright."
       },
       "colourTest": {
         "type": "string",
         "title": "Test page",
         "enum": [
-          "off",
-          "erithacus-rubecula/original",
-          "erithacus-rubecula/corrected",
-          "pyrrhula-pyrrhula/original",
-          "pyrrhula-pyrrhula/corrected",
-          "turdus-merula/original",
-          "turdus-merula/corrected",
-          "carduelis-carduelis/original",
-          "carduelis-carduelis/corrected",
-          "alcedo-atthis/original",
-          "alcedo-atthis/corrected",
-          "troglodytes-troglodytes/original",
-          "troglodytes-troglodytes/corrected",
-          "chloris-chloris/original",
-          "chloris-chloris/corrected",
-          "cyanistes-caeruleus/original",
-          "cyanistes-caeruleus/corrected",
-          "tyto-alba/plain",
-          "tyto-alba/leaves",
-          "erithacus-rubecula/plain",
-          "erithacus-rubecula/leaves",
-          "larus-argentatus/plain",
-          "larus-argentatus/leaves",
-          "sturnus-vulgaris/plain",
-          "sturnus-vulgaris/leaves",
-          "charadrius-hiaticula/plain",
-          "charadrius-hiaticula/leaves",
-          "troglodytes-troglodytes/plain",
-          "troglodytes-troglodytes/leaves",
-          "erithacus-rubecula/spring",
-          "erithacus-rubecula/summer",
-          "erithacus-rubecula/autumn",
-          "erithacus-rubecula/winter",
-          "asio-otus/plain",
-          "asio-otus/spring",
-          "asio-otus/summer",
-          "asio-otus/autumn",
-          "asio-otus/winter"
-        ],
-        "enumNames": [
-          "Off: show the birds as normal",
-          "Robin: original colours",
-          "Robin: corrected colours",
-          "Bullfinch: original colours",
-          "Bullfinch: corrected colours",
-          "Blackbird: original colours",
-          "Blackbird: corrected colours",
-          "Goldfinch: original colours",
-          "Goldfinch: corrected colours",
-          "Kingfisher: original colours",
-          "Kingfisher: corrected colours",
-          "Wren: original colours",
-          "Wren: corrected colours",
-          "Greenfinch: original colours",
-          "Greenfinch: corrected colours",
-          "Blue Tit: original colours",
-          "Blue Tit: corrected colours",
+          "Off",
+          "Ink chart: the six inks and four mixes",
+          "Colour test, Robin: original colours",
+          "Colour test, Robin: corrected colours",
+          "Colour test, Robin: half-strength correction",
+          "Colour test, Robin: warm colours only",
+          "Colour test, Bullfinch: original colours",
+          "Colour test, Bullfinch: corrected colours",
+          "Colour test, Blackbird: original colours",
+          "Colour test, Blackbird: corrected colours",
+          "Colour test, Goldfinch: original colours",
+          "Colour test, Goldfinch: corrected colours",
+          "Colour test, Goldfinch: half-strength correction",
+          "Colour test, Goldfinch: warm colours only",
+          "Colour test, Kingfisher: original colours",
+          "Colour test, Kingfisher: corrected colours",
+          "Colour test, Kingfisher: half-strength correction",
+          "Colour test, Kingfisher: warm colours only",
+          "Colour test, Wren: original colours",
+          "Colour test, Wren: corrected colours",
+          "Colour test, Greenfinch: original colours",
+          "Colour test, Greenfinch: corrected colours",
+          "Colour test, Blue Tit: original colours",
+          "Colour test, Blue Tit: corrected colours",
           "Leaves test, Barn Owl: plain",
           "Leaves test, Barn Owl: leaf frame",
           "Leaves test, Robin: plain",
@@ -174,10 +120,18 @@
           "Seasons test, Long-eared Owl: spring",
           "Seasons test, Long-eared Owl: summer",
           "Seasons test, Long-eared Owl: autumn",
-          "Seasons test, Long-eared Owl: winter"
+          "Seasons test, Long-eared Owl: winter",
+          "Paper test, Robin: 1 (as now)",
+          "Paper test, Robin: 2",
+          "Paper test, Robin: 3",
+          "Paper test, Robin: 4 (warmest)",
+          "Paper test, Barn Owl: 1 (as now)",
+          "Paper test, Barn Owl: 2",
+          "Paper test, Barn Owl: 3",
+          "Paper test, Barn Owl: 4 (warmest)"
         ],
-        "default": "off",
-        "description": "Temporary: shows one fixed page for comparing on the frame: colours (original vs corrected), the leaf frame (plain vs leaves), or the seasonal plants. Set back to Off when done."
+        "default": "Off",
+        "description": "Temporary: shows one fixed page for comparing on the frame: colours (original vs corrected), the leaf frame (plain vs leaves), the seasonal plants, or the paper warmth. Set back to Off when done."
       }
     }
   }

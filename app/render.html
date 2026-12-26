@@ -52,7 +52,7 @@
         date: "",
         hour: "",
         offline: false,
-        colourTest: "off" // temporary test page: "<bird id>/original|corrected|plain|leaves|spring|summer|autumn|winter"
+        colourTest: "off" // temporary test page: "<bird id>/original|corrected|plain|leaves|spring|summer|autumn|winter|paper1-4", or its label
       };
       const SCARCE_MIN = 3; // a scarce bird needs this many detections before it is shown
       const STATION_TIMEOUT_MS = 5000;
@@ -162,10 +162,100 @@
         return { bird: pool[hash(slot) % pool.length], source: "fallback" };
       }
 
+      // The paperlesspaper app shows each option's value as its label, so the
+      // options in config.json are plain-English sentences. This turns them back
+      // into the short values the code uses. Old short values still work.
+      const LABELS = {
+        "mode": {
+          "Birds heard at the station (bird of the day when quiet)": "station",
+          "Irish bird of the day only": "birdOfDay"
+        },
+        "pick": {
+          "Take turns through today's birds": "rotate",
+          "The bird heard most recently": "latest"
+        },
+        "period": {
+          "24 hours": "day",
+          "7 days": "week"
+        },
+        "layout": {
+          "Alternate: two plates one day, one big plate the next": "alternate",
+          "Always two plates, one above the other": "stacked",
+          "Always one big plate": "single"
+        },
+        "fallbackPerDay": {
+          "Once a day": 1,
+          "Twice a day": 2
+        },
+        "colourTest": {
+          "Off": "off",
+          "Ink chart: the six inks and four mixes": "inkchart/chart",
+          "Colour test, Robin: original colours": "erithacus-rubecula/original",
+          "Colour test, Robin: corrected colours": "erithacus-rubecula/corrected",
+          "Colour test, Robin: half-strength correction": "erithacus-rubecula/half",
+          "Colour test, Robin: warm colours only": "erithacus-rubecula/warm",
+          "Colour test, Bullfinch: original colours": "pyrrhula-pyrrhula/original",
+          "Colour test, Bullfinch: corrected colours": "pyrrhula-pyrrhula/corrected",
+          "Colour test, Blackbird: original colours": "turdus-merula/original",
+          "Colour test, Blackbird: corrected colours": "turdus-merula/corrected",
+          "Colour test, Goldfinch: original colours": "carduelis-carduelis/original",
+          "Colour test, Goldfinch: corrected colours": "carduelis-carduelis/corrected",
+          "Colour test, Goldfinch: half-strength correction": "carduelis-carduelis/half",
+          "Colour test, Goldfinch: warm colours only": "carduelis-carduelis/warm",
+          "Colour test, Kingfisher: original colours": "alcedo-atthis/original",
+          "Colour test, Kingfisher: corrected colours": "alcedo-atthis/corrected",
+          "Colour test, Kingfisher: half-strength correction": "alcedo-atthis/half",
+          "Colour test, Kingfisher: warm colours only": "alcedo-atthis/warm",
+          "Colour test, Wren: original colours": "troglodytes-troglodytes/original",
+          "Colour test, Wren: corrected colours": "troglodytes-troglodytes/corrected",
+          "Colour test, Greenfinch: original colours": "chloris-chloris/original",
+          "Colour test, Greenfinch: corrected colours": "chloris-chloris/corrected",
+          "Colour test, Blue Tit: original colours": "cyanistes-caeruleus/original",
+          "Colour test, Blue Tit: corrected colours": "cyanistes-caeruleus/corrected",
+          "Leaves test, Barn Owl: plain": "tyto-alba/plain",
+          "Leaves test, Barn Owl: leaf frame": "tyto-alba/leaves",
+          "Leaves test, Robin: plain": "erithacus-rubecula/plain",
+          "Leaves test, Robin: leaf frame": "erithacus-rubecula/leaves",
+          "Leaves test, Herring Gull: plain": "larus-argentatus/plain",
+          "Leaves test, Herring Gull: leaf frame": "larus-argentatus/leaves",
+          "Leaves test, Starling: plain": "sturnus-vulgaris/plain",
+          "Leaves test, Starling: leaf frame": "sturnus-vulgaris/leaves",
+          "Leaves test, Ringed Plover: plain": "charadrius-hiaticula/plain",
+          "Leaves test, Ringed Plover: leaf frame": "charadrius-hiaticula/leaves",
+          "Leaves test, Wren: plain": "troglodytes-troglodytes/plain",
+          "Leaves test, Wren: leaf frame": "troglodytes-troglodytes/leaves",
+          "Seasons test, Robin: spring": "erithacus-rubecula/spring",
+          "Seasons test, Robin: summer": "erithacus-rubecula/summer",
+          "Seasons test, Robin: autumn": "erithacus-rubecula/autumn",
+          "Seasons test, Robin: winter": "erithacus-rubecula/winter",
+          "Seasons test, Long-eared Owl: plain": "asio-otus/plain",
+          "Seasons test, Long-eared Owl: spring": "asio-otus/spring",
+          "Seasons test, Long-eared Owl: summer": "asio-otus/summer",
+          "Seasons test, Long-eared Owl: autumn": "asio-otus/autumn",
+          "Seasons test, Long-eared Owl: winter": "asio-otus/winter",
+          "Paper test, Robin: 1 (as now)": "erithacus-rubecula/paper1",
+          "Paper test, Robin: 2": "erithacus-rubecula/paper2",
+          "Paper test, Robin: 3": "erithacus-rubecula/paper3",
+          "Paper test, Robin: 4 (warmest)": "erithacus-rubecula/paper4",
+          "Paper test, Barn Owl: 1 (as now)": "tyto-alba/paper1",
+          "Paper test, Barn Owl: 2": "tyto-alba/paper2",
+          "Paper test, Barn Owl: 3": "tyto-alba/paper3",
+          "Paper test, Barn Owl: 4 (warmest)": "tyto-alba/paper4"
+        }
+      };
+      function normalise(settings) {
+        const out = { ...settings };
+        for (const [key, map] of Object.entries(LABELS)) {
+          const v = out[key];
+          if (v !== undefined && Object.prototype.hasOwnProperty.call(map, String(v))) out[key] = map[String(v)];
+        }
+        return out;
+      }
+
       async function renderPayload(payload) {
         try {
           markLoading();
-          const settings = mergeSettings(DEFAULTS, getSettings(payload), getQuerySettings());
+          const settings = normalise(mergeSettings(DEFAULTS, getSettings(payload), getQuerySettings()));
           const when = dublinNow(settings);
           const birds = await (await fetch("./birds.json")).json();
 
@@ -182,7 +272,7 @@
 
           const portrait = window.innerHeight > window.innerWidth;
           const test = String(settings.colourTest || "off");
-          if (/^[a-z-]+\/(original|corrected|plain|leaves|spring|summer|autumn|winter)$/.test(test)) {
+          if (/^[a-z-]+\/(original|corrected|plain|leaves|spring|summer|autumn|winter|paper[1-4]|half|warm|chart)$/.test(test)) {
             // Test page: one fixed page, the same plate in either version.
             const [id, version] = test.split("/");
             img.src = `./test/${id}-${version}-${portrait ? "p" : "l"}.png`;
