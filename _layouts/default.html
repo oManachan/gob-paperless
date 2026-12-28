@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>{% if page.title and page.title != "Gob" %}{{ page.title }} | {% endif %}Gob</title>
+  <meta name="description" content="Irish birds on an e-ink frame, as hand-coloured 19th-century plates.">
+  <style>
+    /* Easy on the eyes: warm paper in light mode, soft charcoal in dark mode.
+       Follows the reader's own light/dark setting. */
+    :root {
+      --bg: #f4efe4; --text: #2e2b26; --muted: #6b655b; --link: #7a3b1d;
+      --rule: #ddd4c3; --panel: #ece5d6; --code: #e6dece;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1e1f1c; --text: #ddd8cc; --muted: #a39d90; --link: #e0a473;
+        --rule: #3a3a35; --panel: #262723; --code: #2c2d28;
+      }
+    }
+    html { background: var(--bg); }
+    body {
+      margin: 0 auto; max-width: 46rem; padding: 2.5rem 1.25rem 4rem;
+      color: var(--text); background: var(--bg);
+      font: 1.06rem/1.65 Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    }
+    h1, h2, h3 { font-weight: normal; line-height: 1.25; }
+    h1 { font-size: 2.4rem; margin: 0 0 .3rem; }
+    h2 { font-size: 1.5rem; margin-top: 2.6rem; padding-bottom: .3rem; border-bottom: 1px solid var(--rule); }
+    h3 { font-size: 1.15rem; margin-top: 1.8rem; }
+    a { color: var(--link); text-underline-offset: 2px; }
+    p, li { max-width: 40rem; }
+    img { max-width: 100%; height: auto; border-radius: 3px; }
+    p[align="center"] img { margin: .3rem; box-shadow: 0 1px 4px rgba(0,0,0,.18); }
+    em { color: var(--muted); }
+    strong em, em strong { color: var(--text); }
+    hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
+    table { border-collapse: collapse; width: 100%; margin: 1.2rem 0; font-size: .95rem; display: block; overflow-x: auto; }
+    th, td { text-align: left; vertical-align: top; padding: .45rem .7rem; border-bottom: 1px solid var(--rule); }
+    th { background: var(--panel); font-weight: normal; }
+    code { font: .88em/1.4 ui-monospace, Menlo, Consolas, monospace; background: var(--code); padding: .1em .35em; border-radius: 3px; }
+    pre { background: var(--code); padding: .9rem 1rem; border-radius: 4px; overflow-x: auto; }
+    pre code { background: none; padding: 0; }
+    blockquote { margin: 1.2rem 0; padding: .2rem 1rem; border-left: 3px solid var(--rule); color: var(--muted); }
+    footer { margin-top: 3.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: .9rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+{{ content }}
+  </main>
+  <footer>Gob is open source: <a href="https://github.com/oManachan/gob-paperless">source on GitHub</a>.</footer>
+</body>
+</html>

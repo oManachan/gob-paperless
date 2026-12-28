@@ -3,6 +3,12 @@
 Version numbers follow MAJOR.MINOR.PATCH. While Gob is on 0.x, anything can
 still change, including the settings.
 
+## Unreleased
+
+- **Website easier on the eyes.** The project page now has warm paper colours
+  in light mode and soft charcoal in dark mode, following the reader's own
+  setting (`_layouts/default.html`). The frame integration is unchanged.
+
 ## 0.2.2 (December 2026)
 
 - **The panel measured.** The ink chart photographed in RAW on a real frame
