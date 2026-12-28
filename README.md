@@ -23,6 +23,23 @@ the public station directly.
 
 *Previews are coloured to match how the panel's six inks look on the glass.*
 
+## Why I made Gob
+
+I love birds and I love technology, and when I saw
+[Fugleramme](https://github.com/arnegiacomo/fugleramme) I wanted one straight
+away. I still do, and I still plan to build one.
+
+Pricing up the parts, I kept chasing a better microphone, a better screen, a
+better everything, until it was more than I could afford and likely to sit on a
+shelf unfinished. So I started looking for a way to get the same result without
+a Raspberry Pi or a microphone. Public listening stations like BirdWeather
+already hear the birds. I just needed something to show them on.
+
+Then I found paperlesspaper: an open-source e-ink frame with an app that anyone
+can point at an integration's address, no tech skills needed. That was it: old
+plates of Irish birds, the birds actually being heard nearby, and nothing to
+build or run at home.
+
 ## What it does
 
 - **Live birds.** Reads the station's species list for the last day (or week)
@@ -128,6 +145,12 @@ frame is in progress, including the colour correction and a leaf frame
 whose plants change with the season (the Test page setting). Changes by
 version: [`CHANGELOG.md`](CHANGELOG.md). Planned: more Irish species, and choosing any
 BirdWeather station in Ireland.
+
+## What's next
+
+Gob is still being tested on a real frame. Once it's settled, I'd like to offer
+it to paperlesspaper as an official integration, so anyone can pick it from the
+app without pasting an address.
 
 ## Credits and licences
 
