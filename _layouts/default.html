@@ -33,6 +33,14 @@
     p, li { max-width: 40rem; }
     img { max-width: 100%; height: auto; border-radius: 3px; }
     p[align="center"] img { margin: .3rem; box-shadow: 0 1px 4px rgba(0,0,0,.18); }
+    /* On phones: one image per row, as large as the screen allows.
+       Tall pages are capped by screen height, wide ones by screen width. */
+    @media (max-width: 600px) {
+      p[align="center"] img {
+        display: block; width: auto; max-width: 100%; max-height: 80vh;
+        margin: 0 auto 1.1rem;
+      }
+    }
     em { color: var(--muted); }
     strong em, em strong { color: var(--text); }
     hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
