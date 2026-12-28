@@ -7,7 +7,9 @@ nudges each source colour so that, once dithered, it lands on the plate's own
 hue.
 
   1. Forward model: dither a flat patch of every colour on a grid and average
-     the inks as they look on the glass (paperlesspaper's measured colours).
+     the inks as they look on the glass. The ink colours and the dot gain were
+     measured on a real OpenPaper 7 panel (Gob ink chart, RAW photo in
+     daylight, flat-fielded against the white mount).
   2. Target: keep the lightness and colourfulness the dither already gives each
      colour (Fugleramme's look), but turn its hue back to the plate's hue.
      Hues are compared against each side's own paper, the plate's cream and
@@ -30,7 +32,12 @@ HERE = Path(__file__).resolve().parent
 LUT_FILE = HERE.parent / "data" / "colour_lut.npz"
 
 # Ink order as in Fugleramme's dither: black, white, yellow, red, blue, green.
-GLASS = ["1F2226", "B9C7C9", "C1BB1E", "62201E", "233F8E", "35563A"]
+# Measured on the panel (scaled so white's green matches paperlesspaper's figure).
+GLASS = ["382F42", "B6C7CE", "BDB948", "80292A", "3F72BA", "436E61"]
+GLASS_PUBLISHED = ["1F2226", "B9C7C9", "C1BB1E", "62201E", "233F8E", "35563A"]  # paperlesspaper's
+# Dot gain: a black or red dot darkens each of its 4 neighbours by this share
+# (per R, G, B). Measured from 1-pixel checkerboards of black+white and yellow+red.
+DOTGAIN = {0: (0.088, 0.096, 0.066), 3: (0.0, 0.037, 0.0)}
 PLATE_PAPER = (233, 225, 202)
 
 GRID = 17          # forward samples per channel
@@ -62,6 +69,19 @@ def _glass_lin():
     return _lin([[int(h[i:i + 2], 16) for i in (0, 2, 4)] for h in GLASS])
 
 
+def reflectance(idx):
+    """Linear glass colour of every pixel of a dithered page (ink indices),
+    with dot gain: dark dots spread into their 4 neighbours."""
+    glass = _glass_lin()
+    d = np.zeros((6, 3))
+    for k, v in DOTGAIN.items():
+        d[k] = v
+    D = d[idx]
+    S = np.zeros_like(D)
+    S[1:] += D[:-1]; S[:-1] += D[1:]; S[:, 1:] += D[:, :-1]; S[:, :-1] += D[:, 1:]
+    return glass[idx] * np.clip(1 - S, 0, 1)
+
+
 # --------------------------------------------------------------- forward model
 def forward_grid(dither):
     """Glass colour (linear RGB) that each grid colour becomes after the dither."""
@@ -74,13 +94,12 @@ def forward_grid(dither):
         r, q = divmod(i, per_row)
         big[r * PATCH:(r + 1) * PATCH, q * PATCH:(q + 1) * PATCH] = np.rint(c)
     idx = np.asarray(dither(Image.fromarray(big)))
-    glass = _glass_lin()
+    refl = reflectance(idx)
     o = (PATCH - INNER) // 2
     out = np.empty((len(cols), 3))
     for i in range(len(cols)):
         r, q = divmod(i, per_row)
-        p = idx[r * PATCH + o:r * PATCH + o + INNER, q * PATCH + o:q * PATCH + o + INNER]
-        out[i] = glass[p].reshape(-1, 3).mean(0)
+        out[i] = refl[r * PATCH + o:r * PATCH + o + INNER, q * PATCH + o:q * PATCH + o + INNER].reshape(-1, 3).mean(0)
     return out.reshape(GRID, GRID, GRID, 3)
 
 
@@ -100,10 +119,19 @@ def _interp(grid, rgb):
 
 
 # ------------------------------------------------------------------- the table
-def build(dither, lift=LIFT, out=None):
+def build(dither, lift=LIFT, out=None, white="panel"):
+    """white="panel": hues are judged against each side's own paper (the panel's
+    dithered paper and the plate's cream), so the panel's cool cast is ignored.
+    white="true": hues are judged against neutral white on both sides, so the
+    table also works against the panel's cool cast. The paper colour itself is
+    left alone either way (the paper test sets its warmth)."""
     fwd_lin = forward_grid(dither)
     panel_white = _xyz(_interp(fwd_lin, PLATE_PAPER))  # the plate's paper, as the panel shows it
     plate_white = _xyz(_lin(PLATE_PAPER))
+    if white == "true":
+        d65 = _xyz(np.ones(3))
+        panel_white = d65 * panel_white[1] / d65[1]
+        plate_white = d65 * plate_white[1] / d65[1]
     fwd_lab = _lab(_xyz(fwd_lin), panel_white)
 
     v = np.linspace(0, 255, OUT_GRID)
@@ -116,7 +144,10 @@ def build(dither, lift=LIFT, out=None):
     c_orig = np.hypot(orig[:, 1], orig[:, 2])
     h_orig = np.arctan2(orig[:, 2], orig[:, 1])
     # Greys have no hue to keep, and black stays black: fade the correction in from chroma 6 to 16.
-    w = np.clip((c_orig - 6) / 10, 0, 1)[:, None]
+    w = np.clip((c_orig - 6) / 10, 0, 1)
+    if white == "true":  # leave the plate's paper and colours near it as they are
+        w = w * np.clip((np.linalg.norm(src - np.array(PLATE_PAPER), axis=1) - 12) / 20, 0, 1)
+    w = w[:, None]
     # Dark colours: give back part of the plate's own lightness, so dark olive
     # and brown read as colour rather than near-black. Pale colours keep
     # Fugleramme's darkening, which is what lets pale plumage take ink.
@@ -167,7 +198,9 @@ def correct(page: Image.Image, lut_file=None) -> Image.Image:
 if __name__ == "__main__":
     sys.path.insert(0, sys.argv[1])
     from fugleramme.render.dither import dither
-    b, a, w = build(dither)
+    white = sys.argv[2] if len(sys.argv) > 2 else "panel"
+    out = sys.argv[3] if len(sys.argv) > 3 else None
+    b, a, w = build(dither, white=white, out=out)
     m = w > 0.5
     print("hue/target error (dE) on coloured grid points: before median %.1f p90 %.1f -> after median %.1f p90 %.1f"
           % (np.median(b[m]), np.percentile(b[m], 90), np.median(a[m]), np.percentile(a[m], 90)))

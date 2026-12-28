@@ -3,6 +3,24 @@
 Version numbers follow MAJOR.MINOR.PATCH. While Gob is on 0.x, anything can
 still change, including the settings.
 
+## 0.2.2 (December 2026)
+
+- **The panel measured.** The ink chart photographed in RAW on a real frame
+  (`data/panel_measurement.json`). The panel's white is cooler and its blue
+  and green brighter and bluer than paperlesspaper's published colours, and
+  black dots spread into their neighbours (fine black-and-white patterns come
+  out about a third darker than the inks alone predict).
+- **New colour table built on those measurements**, including the dot spread
+  (`tools/colour_lut.py`, `data/colour_lut_measured.npz`), plus a variant that
+  judges colours against true white instead of the panel's own white
+  (`data/colour_lut_measured_truewhite.npz`). The bird pages still use the old
+  table (`data/colour_lut.npz`) until the frame test picks one.
+- **Colour compare pages.** Robin, Goldfinch and Kingfisher, six versions side
+  by side on one page so they share the same light: original, old table, new
+  table, new table against true white, half strength, warm colours only.
+  They replace 0.2.1's separate half-strength and warm-only pages.
+- Corrected colour test pages and the paper test pages now use the new table.
+
 ## 0.2.1 (December 2026)
 
 - **Settings show plain English.** The paperlesspaper app shows each option's

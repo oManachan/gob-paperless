@@ -190,22 +190,19 @@
         "colourTest": {
           "Off": "off",
           "Ink chart: the six inks and four mixes": "inkchart/chart",
+          "Colour compare, Robin: six versions side by side": "erithacus-rubecula/compare",
+          "Colour compare, Goldfinch: six versions side by side": "carduelis-carduelis/compare",
+          "Colour compare, Kingfisher: six versions side by side": "alcedo-atthis/compare",
           "Colour test, Robin: original colours": "erithacus-rubecula/original",
           "Colour test, Robin: corrected colours": "erithacus-rubecula/corrected",
-          "Colour test, Robin: half-strength correction": "erithacus-rubecula/half",
-          "Colour test, Robin: warm colours only": "erithacus-rubecula/warm",
           "Colour test, Bullfinch: original colours": "pyrrhula-pyrrhula/original",
           "Colour test, Bullfinch: corrected colours": "pyrrhula-pyrrhula/corrected",
           "Colour test, Blackbird: original colours": "turdus-merula/original",
           "Colour test, Blackbird: corrected colours": "turdus-merula/corrected",
           "Colour test, Goldfinch: original colours": "carduelis-carduelis/original",
           "Colour test, Goldfinch: corrected colours": "carduelis-carduelis/corrected",
-          "Colour test, Goldfinch: half-strength correction": "carduelis-carduelis/half",
-          "Colour test, Goldfinch: warm colours only": "carduelis-carduelis/warm",
           "Colour test, Kingfisher: original colours": "alcedo-atthis/original",
           "Colour test, Kingfisher: corrected colours": "alcedo-atthis/corrected",
-          "Colour test, Kingfisher: half-strength correction": "alcedo-atthis/half",
-          "Colour test, Kingfisher: warm colours only": "alcedo-atthis/warm",
           "Colour test, Wren: original colours": "troglodytes-troglodytes/original",
           "Colour test, Wren: corrected colours": "troglodytes-troglodytes/corrected",
           "Colour test, Greenfinch: original colours": "chloris-chloris/original",
@@ -272,7 +269,7 @@
 
           const portrait = window.innerHeight > window.innerWidth;
           const test = String(settings.colourTest || "off");
-          if (/^[a-z-]+\/(original|corrected|plain|leaves|spring|summer|autumn|winter|paper[1-4]|half|warm|chart)$/.test(test)) {
+          if (/^[a-z-]+\/(original|corrected|plain|leaves|spring|summer|autumn|winter|paper[1-4]|chart|compare)$/.test(test)) {
             // Test page: one fixed page, the same plate in either version.
             const [id, version] = test.split("/");
             img.src = `./test/${id}-${version}-${portrait ? "p" : "l"}.png`;
